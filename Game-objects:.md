@@ -6,9 +6,7 @@ This class has just a texture, position of this texture(relative by center) and 
 for bliting this texture.
 
 ## class DynamicObject :public BaseObject
-Add phisic dynamic body.
-Has a constructor:
-DynamicObject(b2World* World, sf::Vector2f initCord, std::string texture, std::string name, figureType type, float figureSize = 0, bool isSensor = false);
+Add phisic dynamic body with texture.
 
 type of figure:
  - tringle, pentagon, intnugon - make equilateral figures, where length from center to corner equal figureSize.Texture have to be square.
@@ -17,7 +15,7 @@ type of figure:
 ![](https://pp.userapi.com/c639430/v639430914/15177/kWvOyHERQGc.jpg)
 
 ## class StaticObject :public BaseObject
-Add phisic static body.
+Add phisic static body with texture.
 
 type of figure:
 the same as in DynamicObject
