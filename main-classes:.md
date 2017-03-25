@@ -1,5 +1,6 @@
 ## class spl::Window
- - main class, which control window and view
+ - main class, which control window and view.
+
 for adding Drawable object for blitting you need to do this construction:
 `
 spl::ToDraw draw = { &some_shape, depthRender};
