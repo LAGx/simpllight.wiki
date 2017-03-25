@@ -9,9 +9,9 @@ for bliting this texture.
 Add phisic dynamic body with texture.
 
 type of figure:
- - tringle, pentagon, intnugon - make equilateral figures, where length from center to corner equal figureSize.Texture have to be square.
- - rect - make phisic body by side of texture. FigureSize - indent by size for shadow.
- - circle - figureSize - radius. Texture have to be square.
+ - tringle_T, pentagon_T, intnugon_T - make equilateral figures, where length from center to corner equal figureSize.Texture have to be square.
+ - rect_T - make phisic body by side of texture. FigureSize - indent by size for shadow.
+ - circle_T - figureSize - radius. Texture have to be square.
 ![](https://pp.userapi.com/c639430/v639430914/15177/kWvOyHERQGc.jpg)
 
 ## class StaticObject :public BaseObject
