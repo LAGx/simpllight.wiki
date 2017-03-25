@@ -22,6 +22,6 @@ type of figure:
 tringle, pentagon, intnugon - make equilateral figures, where length from center to corner equal figureSize.Texture have to be square.
 rect - make phisic body by side of texture. FigureSize - indent by size for shadow.
 circle - figureSize - radius.Texture have to be square.
-![](https://vk.com/photo-139444023_456239028)
+![](https://pp.userapi.com/c639430/v639430914/15177/kWvOyHERQGc.jpg)
 
 # ANOTHER CLASSES:
